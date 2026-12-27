@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep this institute website on TanStack Start with shared service content in `src/lib/services.ts`; a single content source keeps the five business areas consistent.
+- Use semantic colors and typography in `src/styles.css`; this keeps the site's visual direction consistent across screen sizes.
